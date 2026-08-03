@@ -88,7 +88,7 @@ MQTT_TOPIC_LIVE_HOURLY = "smartchecksheet/hourly"
 MQTT_TOPIC_LIVE_SNAPSHOT = "smartchecksheet/live"
 
 # Google Sheets Web App URL
-WEB_APP_URL = "https://script.google.com/macros/s/AKfycbyh8cXOCpU3TJciLMMzHVnZu5mE5gBypjRguNO8HDXKja3BU2qfw_S02zuRVbpjaAdyOw/exec"
+WEB_APP_URL = "https://script.google.com/macros/s/AKfycbz7XCglJMnSs2Xuhpol3ElSm99JhUuASxGZZZ-mEP4eLQLHteIHxiC-E1Tzk4zATWGt1g/exec"
 
 # SQLite recovery/outbox configuration. The API sender is intentionally OFF
 # until ABB4_API_ENABLED=true and the future Express endpoint is configured.
